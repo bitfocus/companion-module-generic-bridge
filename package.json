@@ -5,7 +5,7 @@
 	"description": "Generic Bridge for Reflecting States in Bitfocus Companion",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/rse/companion-module-generic-bridge.git"
+		"url": "git+https://github.com/bitfocus/companion-module-generic-bridge.git"
 	},
 	"type": "module",
 	"main": "main.mjs",
